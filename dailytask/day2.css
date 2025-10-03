@@ -1,0 +1,55 @@
+html, body {
+   height: 100%;
+   margin: 0;
+   padding: 0;
+  font-family: "Baloo Bhai 2", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.para{
+   margin-bottom: 8%;
+   padding: 0px;
+   position: fixed;
+   background-size: cover;
+   background-repeat: no-repeat;
+   height: 900px;
+   width: 1700px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230610/pngtree-flame-lighted-car-desktop-wallpaper-hd-1920x1080-image_2935337.jpg);
+   
+}
+
+ h1{
+   font-weight: 900px;
+   font-size: 100px;
+   color: white;
+   display: flex;
+   justify-content: center;
+   margin-top: 150px;
+   margin-right: 70px;
+   font-family: Arial, Helvetica, sans-serif
+   
+}
+
+
+button {
+   background-color: red;
+   color: white;
+   padding: 10px 30px;
+   border: none;
+   border-radius: 5px;
+   font-size: 20px;
+   cursor: pointer;
+   margin-top: 30px;
+}
+.para button:hover{
+   color: rgb(112, 25, 25);
+}
+.para{
+   background-color: yellow;
+}

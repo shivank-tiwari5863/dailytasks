@@ -1,0 +1,5 @@
+.n {
+  width: 200px;
+  height: 200px;
+  background: conic-gradient(at 50% 30%, red, yellow, green, blue);
+}

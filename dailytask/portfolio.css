@@ -1,0 +1,169 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f9;
+  color: #111;
+  line-height: 1.5;
+}
+
+/* ---------- HEADER ---------- */
+.head {
+  text-align: center;
+  padding: 40px 20px;
+  background: #222;
+  color: #fff;
+}
+
+.head h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+#head1 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ddd;
+}
+
+/* ---------- ABOUT ---------- */
+.about {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.about h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.about p {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.Education {
+  background: linear-gradient(to bottom, #e3f0fa, #b3cde8);
+  padding: 40px 0;
+  border-radius: 16px;
+  width: 80%;
+  margin: 40px auto 0 auto;
+}
+
+.Education h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.clg {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.school {
+  background: #e6e6e6;
+  width: 60%;
+  margin: 0 auto 20px auto;
+  padding: 18px 0;
+  border-radius: 10px;
+  font-size: 1.15rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+/* ---------- COMMON SECTIONS (Skills, Projects, Contact) ---------- */
+.section {
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 10px;
+  padding: 40px 30px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+.card-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 80%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.pill {
+  background: #fff;
+  padding: 14px 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(12,20,40,0.06);
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ---------- SPECIFIC SECTIONS ---------- */
+.skills {
+  background: #fde9b8;
+}
+
+.skills .pill {
+  text-transform: uppercase;
+}
+
+.projects {
+  background: #e8ddff;
+}
+
+.projects .pill {
+  text-align: left;
+  font-weight: 500;
+  color: #444;
+}
+
+.contact {
+  background: linear-gradient(180deg, #c5f7d3, #b0e3c1);
+}
+
+.contact .pill {
+  text-align: left;
+  font-weight: 500;
+  color: #222;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 600px) {
+  .head h1 {
+    font-size: 26px;
+  }
+  #head1 {
+    font-size: 15px;
+  }
+  .about, .section {
+    padding: 20px;
+  }
+  .section-title {
+    font-size: 20px;
+  }
+  .pill {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+}
