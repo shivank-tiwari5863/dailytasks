@@ -1,0 +1,161 @@
+ 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            width: 100%;
+            background-color: black;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Navbar */
+        .head {
+            background-color: #000;
+            height: 60px;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 0 16px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .head a {
+            color: #fff;
+            text-decoration: none;
+            padding: 6px 8px;
+            display: inline-block;
+            font-size: 14px;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+
+        .head a:hover {
+            opacity: 1;
+        }
+
+        .head .logo {
+            font-size: 20px;
+            padding: 6px 12px;
+            opacity: 1;
+        }
+
+        .search, .bag {
+            font-size: 16px;
+        }
+
+        /* Offer bar */
+        .para {
+            background-color: #1d1d1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 14px;
+        }
+
+        .para p {
+            margin: 0;
+        }
+
+        /* Hero section */
+        .ma {
+            text-align: center;
+            background-color: black;
+            color: white;
+            padding-top: 40px;
+            min-height: calc(100vh - 100px);
+        }
+
+        .ma h1 {
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .ma h3 {
+            font-size: 28px;
+            font-weight: 400;
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+
+        /* Buttons */
+        .bu {
+            padding-top: 20px;
+            gap: 16px;
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        #learn, #buy {
+            border-radius: 50px;
+            height: 44px;
+            padding: 0 24px;
+            color: white;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+        #learn {
+            background-color: #0071e3;
+        }
+
+        #learn:hover {
+            background-color: #0077ed;
+        }
+
+        #buy {
+            background-color: #1d1d1f;
+        }
+
+        #buy:hover {
+            background-color: #2d2d2f;
+        }
+
+        /* Product image */
+        .img {
+            margin-top: 20px;
+            background-image: url("https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_large_2x.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            width: 100%;
+            height: 600px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .head {
+                gap: 15px;
+                padding: 0 10px;
+            }
+            
+            .head a {
+                font-size: 12px;
+            }
+            
+            .ma h1 {
+                font-size: 40px;
+            }
+            
+            .ma h3 {
+                font-size: 20px;
+            }
+            
+            .img {
+                height: 400px;
+            }
+        }
